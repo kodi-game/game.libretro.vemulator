@@ -22,6 +22,7 @@
 		<assets>
 			<icon>resources/icon.png</icon>
 		</assets>
+		<summary lang="ca_ES">VeMUlator</summary>
 		<summary lang="cs_CZ">VeMUlator</summary>
 		<summary lang="da_DK">VeMUlator</summary>
 		<summary lang="en_GB">VeMUlator</summary>
@@ -32,6 +33,7 @@
 		<summary lang="ru_RU">VeMUlator</summary>
 		<summary lang="sv_SE">VeMUlator</summary>
 		<summary lang="zh_CN">VeMUlator</summary>
+		<description lang="ca_ES">Una adaptació per a libretro de VeMUlator, l&apos;emulador de la Visual Memory Unit de SEGA.</description>
 		<description lang="cs_CZ">Port emulátoru SEGA Visual Memory Unit VeMUlator pro libretro.</description>
 		<description lang="da_DK">En port af SEGA Visual Memory Unit-emulatoren VeMUlator for libretro.</description>
 		<description lang="de_DE">Eine Portierung des SEGA-Visual-Memory-Unit-Emulators VeMUlator für libretro.</description>
